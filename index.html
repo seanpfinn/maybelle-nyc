@@ -288,7 +288,8 @@ html.js.ready .tl li{opacity:1;transform:none;transition:opacity .6s ease,transf
   .burger{display:inline-flex;align-items:center}
   .head-book{display:none}
   .hero{height:auto;min-height:calc(100svh - 112px)}
-  .hero-in{padding-top:clamp(200px,40vh,360px);padding-bottom:132px}
+  .hero-in{padding-top:clamp(200px,40vh,360px);padding-bottom:196px}
+  .timeline{bottom:80px}
   .hero::before{background:linear-gradient(0deg,rgba(28,19,13,.88) 0%,rgba(28,19,13,.5) 45%,rgba(28,19,13,.05) 75%)}
   .hero .lede{display:none}
   .hero-cta{display:none}
@@ -564,8 +565,8 @@ html.js.ready .tl li{opacity:1;transform:none;transition:opacity .6s ease,transf
   d.getElementById('yr').textContent=new Date().getFullYear();
   // load sequence
   var done=false; function ready(){ if(done) return; done=true; html.classList.add('ready'); setTimeout(function(){ var t=d.querySelector('.tabbar'); t&&t.classList.add('in'); },250); }
-  window.addEventListener('load',function(){ (d.fonts?d.fonts.ready:Promise.resolve()).then(function(){ setTimeout(ready,250); }); });
-  setTimeout(ready,4000);
+  (d.fonts?d.fonts.ready:Promise.resolve()).then(function(){ setTimeout(ready,250); });
+  setTimeout(ready,2500);
   if(matchMedia('(prefers-reduced-motion: reduce)').matches) ready();
   d.querySelectorAll('.tl li').forEach(function(li,i){ li.style.transitionDelay=(0.45+i*0.07)+'s'; });
 
