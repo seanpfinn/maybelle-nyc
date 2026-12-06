@@ -1,0 +1,61 @@
+# Maybelle Atelier: homepage redesign proposal
+
+A single-file homepage concept for [maybellenyc.com](https://maybellenyc.com) (Maybelle Atelier, vintage bridal, Maplewood NJ), built from the studio's own copy, prices, photography and logo.
+
+**Live preview:** {{PREVIEW_URL}}
+
+## Concept: "The Second Act"
+Every gown in Maybelle's archive has lived a life before the bride who wears it. The hero is that archive itself: an index of decades (1930s, 1950s, 1960s, 1980s, 1990s). Hovering or tapping a decade raises a real Maybelle bride in that era's gown inside an arched frame (a nod to the studio's tall windows).
+
+### Brand read & positioning
+- Voice: romantic, warm, exact. "Bridge the gap between vintage charm and modern fit," "the second act," "unmistakably you."
+- Proud of: one-of-a-kind archive (1920s to the early aughts, no reproductions), heirloom reimagining, Parsons / Vera Wang / Arnold Scaasi / Jenny Packham pedigree, sustainability, NYT / NY Post / The Knot press.
+- **Positioning:** the quiet, exact alternative to the bridal rush. Lead with the archive and say the prices and the path out loud, where peers hide both.
+- Brand tier: **Keep** (logo 3, distinctiveness 3, color 2, type 3, imagery 3, consistency 2). The swash-"b" wordmark, mauve / cocoa palette and photography carry over. The Adobe fonts (Orpheus Pro, Garamond) are swapped for Google's Newsreader (display, true italic) + Hanken Grotesk (body).
+
+### Composition
+Index-as-hero on a 12-column grid: headline and decade index across columns 1–8, the arched photo bleeding off the right edge and overlapping the index rules. Page structure is a long single scroll in chapters, following the bride: archive → press → five paths (with prices) → heirloom before/after → letter from Christine → love notes → sustainability → visit + FAQ. Chosen over a magazine cover and a sticky before/after story because it puts the real gowns and their dates first, which no peer does. On phones the photo leads, decades become a swipe row of chips, and a tab bar (monogram · Paths · Heirloom · Call · Book) rises in after load.
+
+## Audit summary (live site)
+1. **Prices and paths are buried.** Five services with clear, public prices ($699 to $5,000+) live in the FAQ; the homepage shows only a generic "Custom / Curated" pair.
+2. **Four different HoneyBook booking links** (CustomConsultation, a /schedule/ link, the curated link, the heirloom link) are scattered across pages with different labels; nothing helps a bride pick the right one.
+3. **Keyword-string H1** ("Vintage Wedding Dresses NYC & NJ Maybelle Vintage Bridal Atelier") instead of a line in the brand's voice.
+4. **Broken newsletter block** prints "This newsletter signup form needs a storage option…" on every page; sign-ups go nowhere.
+5. **Press logos render at 0px height** on the homepage (NYT, NY Post, The Wed, NJ Bride links are empty).
+6. **Booking page titled "Appointments 1"** with no meta description; inner pages share the logo JPEG as og:image; homepage twitter card is `summary` with an `http://` image.
+7. **Conflicting facts:** try-on sizes "0 to 12" (booking FAQ) vs "0 to 14" (FAQ); contact email `hello@` (booking FAQ, with the mailto link split across five fragments) vs `christine@` (footer).
+8. Review typos ("reveiw"), alt text duplicated / filenames as alt ("SSP_3445.jpg", "Websize Daisy-24 (1).jpeg"), "James Cohen" as an image's alt text.
+9. Gallery filenames include client first names (e.g. "Maybelle Birde Jessica.png", "RACHEL-JURGEN-FINALS"): worth renaming.
+10. Testimonial carousel with no pause control; nav has two rows at desktop widths.
+
+## What's in the redesign
+- Decade index hero (accessible tablist; arrow / Home / End keys; hover on pointer devices).
+- "Five ways in": situation-first tabs ("I have my mother's dress", "I want to try on true vintage", …) that show the real price, timing, steps and the *right* HoneyBook link for each path.
+- Heirloom before/after slider (keyboard-operable range input) with the four-stage process and the $299 design step.
+- Christine's letter with credentials; accessible love-notes carousel (pause, prev/next, aria-live only when paused).
+- Six sustainability commitments, partners, visit facts, FAQ, JSON-LD (`ClothingStore`, `FAQPage`, `VideoObject`).
+
+## Images
+All photography is Maybelle's own, hotlinked from their Squarespace CDN with `?format=` widths and `srcset`. Move it to the new host at launch and confirm photographer credits/usage (e.g. Rachel Leiner Photography, Mod Schwalbe, Julia Maloof Verderosa). No generated imagery is used: the client's editorial photography carries the page, so Flora was not needed here.
+
+## Pattern references (Mobbin, structure only)
+- metic. (pricing section): plain "from" prices per package with one enquire action. Applied to the per-path price tags.
+- Time2book (scheduling flow): pick the service first, then see its duration and details. Applied to the paths chooser before handing off to HoneyBook.
+- User Interviews (booking section): "Not sure which plan is right for you?" next to the form. Applied as the free 15-minute call fallback.
+
+## Spacing, type & performance
+Spacing tokens 8/12/16/24/32/48/64 with one fluid section padding; Newsreader display at 1.0–1.06 line height, body 1.65; labels .12em. axe-core (WCAG 2.2 AA + best practice): 0 violations at 1440 and 390. No horizontal overflow at 1440 / 390 / 360. One `backdrop-filter` (sticky header); one rAF scroll handler; reduced motion shows everything immediately.
+
+## Before launch
+- Logo is traced from the live site's PNG (`logo.svg`, `logo-mono.svg`); replace with the master vector.
+- Confirm: try-on sizes (0–12 vs 0–14), the contact email, "40-minute direct train" wording, decade captions against each photo's actual gown, and photo credits.
+- The CTAs point at the existing HoneyBook links; confirm which links are current.
+- Fix the newsletter block or remove it.
+
+## Files
+`index.html` · `logo.svg` · `logo-mono.svg` · `favicon.svg` · `apple-touch-icon.png` · `icon-192.png` · `icon-512.png` · `site.webmanifest` · `og/og-video.mp4` · `og/og-image.jpg` · `og/og-preview.gif` · `og/og-video.html`
+
+## Social preview & metadata
+![OG preview](og/og-preview.gif)
+
+`og:url`, canonical and all absolute URLs point at {{PREVIEW_URL}}. At launch, find-and-replace that URL with `https://maybellenyc.com`. The OG video is a typographic composition (wordmark, decade index, monogram arch, address ticker, tab bar) rendered at 60 fps.
