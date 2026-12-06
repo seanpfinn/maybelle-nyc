@@ -2,7 +2,7 @@
 
 A single-file homepage concept for [maybellenyc.com](https://maybellenyc.com) (Maybelle Atelier, vintage bridal, Maplewood NJ), built from the studio's own copy, prices, photography and logo.
 
-**Live preview:** {{PREVIEW_URL}}
+**Live preview:** https://maybelle-nyc.vercel.app
 
 ## Concept: "The Second Act"
 Every gown in Maybelle's archive has lived a life before the bride who wears it. The hero is that archive itself: an index of decades (1930s, 1950s, 1960s, 1980s, 1990s). Hovering or tapping a decade raises a real Maybelle bride in that era's gown inside an arched frame (a nod to the studio's tall windows).
@@ -58,4 +58,4 @@ Spacing tokens 8/12/16/24/32/48/64 with one fluid section padding; Newsreader di
 ## Social preview & metadata
 ![OG preview](og/og-preview.gif)
 
-`og:url`, canonical and all absolute URLs point at {{PREVIEW_URL}}. At launch, find-and-replace that URL with `https://maybellenyc.com`. The OG video is a typographic composition (wordmark, decade index, monogram arch, address ticker, tab bar) rendered at 60 fps.
+`og:url`, canonical and all absolute URLs point at https://maybelle-nyc.vercel.app. At launch, find-and-replace that URL with `https://maybellenyc.com`. The OG video is a typographic composition (wordmark, decade index, monogram arch, address ticker, tab bar) rendered at 60 fps.
