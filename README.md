@@ -14,7 +14,7 @@ Every gown in Maybelle's archive has lived a life before the bride who wears it.
 - Brand tier: **Keep** (logo 3, distinctiveness 3, color 2, type 3, imagery 3, consistency 2). The swash-"b" wordmark, mauve / cocoa palette and photography carry over. The Adobe fonts (Orpheus Pro, Garamond) are swapped for Google's Newsreader (display, true italic) + Hanken Grotesk (body).
 
 ### Composition
-Index-as-hero on a 12-column grid: headline and decade index across columns 1–8, the arched photo bleeding off the right edge and overlapping the index rules. Page structure is a long single scroll in chapters, following the bride: archive → press → five paths (with prices) → heirloom before/after → letter from Christine → love notes → sustainability → visit + FAQ. Chosen over a magazine cover and a sticky before/after story because it puts the real gowns and their dates first, which no peer does. On phones the photo leads, decades become a swipe row of chips, and a tab bar (monogram · Paths · Heirloom · Call · Book) rises in after load.
+Index-as-hero on a 12-column grid: headline and decade index across columns 1–8, the arched photo bleeding off the right edge and overlapping the index rules. Page structure is a long single scroll in chapters, following the bride: archive → press → five paths (with prices) → heirloom then-and-now → letter from Christine → love notes → sustainability → visit + FAQ. Chosen over a magazine cover and a sticky before/after story because it puts the real gowns and their dates first, which no peer does. On phones the photo leads, decades become a swipe row of chips, and a tab bar (monogram · Paths · Heirloom · Call · Book) rises in after load.
 
 ## Audit summary (live site)
 1. **Prices and paths are buried.** Five services with clear, public prices ($699 to $5,000+) live in the FAQ; the homepage shows only a generic "Custom / Curated" pair.
@@ -31,7 +31,7 @@ Index-as-hero on a 12-column grid: headline and decade index across columns 1–
 ## What's in the redesign
 - Decade index hero (accessible tablist; arrow / Home / End keys; hover on pointer devices).
 - "Five ways in": situation-first tabs ("I have my mother's dress", "I want to try on true vintage", …) that show the real price, timing, steps and the *right* HoneyBook link for each path.
-- Heirloom before/after slider (keyboard-operable range input) with the four-stage process and the $299 design step.
+- Heirloom "then and now": her mother's 1980s wedding photo laid like a print over the bride in the redesigned dress, beside the four-stage process and the $299 design step. (A drag slider was tried and dropped: the two photos aren't framed alike, so a wipe hid both brides.)
 - Christine's letter with credentials; accessible love-notes carousel (pause, prev/next, aria-live only when paused).
 - Six sustainability commitments, partners, visit facts, FAQ, JSON-LD (`ClothingStore`, `FAQPage`, `VideoObject`).
 
